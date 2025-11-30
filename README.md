@@ -11,13 +11,14 @@ Main Steps
 Problems & Solutions
 
 Problem 1:
+
 Error: `Unresolved reference: lifecycleScope`
 Solution: Add `implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")`
 
 Problem 2:
 
-Error**: `Cannot access database on main thread`
-Solution**: Use `suspend` and `Coroutines`
+Error: `Cannot access database on main thread`
+Solution: Use `suspend` and `Coroutines`
 
 Result
 
